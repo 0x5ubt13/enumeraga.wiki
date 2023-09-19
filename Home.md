@@ -15,6 +15,9 @@
   - Created global variable wordlistsLocated to avoid running func getWordlists() more than once
   - Added check for wordlist snmp.txt
   - Modified runRangeTools() to reflect the change
+- Improved overall readability of the program
+  - Added new comments
+  - Cleaned up statements
 
 ## v0.1.0-beta
 
