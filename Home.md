@@ -1,5 +1,16 @@
 # Changelog Wiki
 
+## v0.1.2-beta
+
+- Added a mutex to avoid an annoying race condition that saw output being mixed on the terminal
+  - Created global outputMutex
+  - Modified func printCustomBiColourMsg()
+- Changed the directory busting flow, now dirsearch is called for a light enumeration without need for the -b flag
+  - Added dirsearch as a requirement
+  - Modified func portsIterator()
+- Added new ideas to the README.md to do list
+
+
 ## v0.1.1-beta
 
 - Added -i / --install flag
