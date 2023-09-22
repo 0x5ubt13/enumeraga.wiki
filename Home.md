@@ -1,5 +1,15 @@
 # Changelog Wiki
 
+## v0.1.4-beta
+
+- Added metasploit-framework, nbtscan-unixwiz and responder-RunFinger to list of installable tools
+  - Modified func aptGetInstallCmd()
+  - Modified func installMissingTools()
+- Avoided an unintentional bottleneck while calling func runRangeTools()
+  - Modified func runRangeTools()
+  - Modified func runTool()
+  - Created func callEternalBlueSweepCheck()
+
 ## v0.1.3-beta
 
 - Changed the last phase to throw a more accurate message
