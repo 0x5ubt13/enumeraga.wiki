@@ -8,7 +8,11 @@
 - Avoided an unintentional bottleneck while calling func runRangeTools()
   - Modified func runRangeTools()
   - Modified func runTool()
+  - Modified func cidrInit()
   - Created func callEternalBlueSweepCheck()
+- Changed the way phases are notified
+  - Deleted func printPhase()
+  - Modified all functions printing phases
 
 ## v0.1.3-beta
 
