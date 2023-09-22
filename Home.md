@@ -1,5 +1,13 @@
 # Changelog Wiki
 
+## v0.1.3-beta
+
+- Changed the last phase to throw a more accurate message
+  - Modified func main()
+  - Modified func finishLine()
+  - Modified func targetInit()
+  - Added new global bool "interrupted"
+
 ## v0.1.2-beta
 
 - Added a mutex to avoid an annoying race condition that saw output being mixed on the terminal
