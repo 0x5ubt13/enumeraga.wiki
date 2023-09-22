@@ -1,4 +1,4 @@
-# Changelog Wiki
+# Changelog entry
 
 ## v0.1.4-beta
 
