@@ -1,5 +1,11 @@
 # Changelog entry
 
+## v0.1.5-beta (Not yet released)
+
+- Added impacket-rpcdump to list of installable tools
+  - Modified func aptGetInstallCmd()
+  - Modified func installMissingTools()
+
 ## v0.1.4-beta
 
 - Added metasploit-framework, nbtscan-unixwiz and responder-RunFinger to list of installable tools
