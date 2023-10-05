@@ -5,6 +5,12 @@
 - Added impacket-rpcdump to list of installable tools
   - Modified func aptGetInstallCmd()
   - Modified func installMissingTools()
+- Improved code readability deleting redundant comments and taking out redundant else statements
+  - Modified func checks()
+  - Modified func checkToolExists()
+  - Modified func main()
+  - Modified func targetInit()
+  - Modified func runTool()
 
 ## v0.1.4-beta
 
