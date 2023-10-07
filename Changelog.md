@@ -1,11 +1,11 @@
 # Changelog entry
 
-## v0.1.5-beta (Not yet released)
+## v0.1.5-beta 
 
 - Added impacket-rpcdump to list of installable tools
   - Modified func aptGetInstallCmd()
   - Modified func installMissingTools()
-- Improved code readability deleting redundant comments and taking out redundant else statements
+- Code hygiene: improved code readability deleting redundant comments and taking out redundant else statements
   - Modified func checks()
   - Modified func checkToolExists()
   - Modified func main()
