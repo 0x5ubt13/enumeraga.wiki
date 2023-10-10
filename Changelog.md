@@ -1,5 +1,9 @@
 # Changelog entry
 
+## v0.1.6-beta
+- Rewrote the whole application using packages to enable `go get`
+  - Binary compiled without errors but further testing is required
+
 ## v0.1.5-beta 
 
 - Added impacket-rpcdump to list of installable tools
