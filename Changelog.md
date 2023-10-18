@@ -1,5 +1,12 @@
 # Changelog entry
 
+## v0.1.7-beta
+- Rewrote func installEnum4linuxNg(), splitting it to increase maintenability
+  - Created new func enum4linuxNgPreReqs()
+  - Created new func gitCloneCmd()
+  - Created new func pipInstallCmd()
+  - Created new func runCmd()
+
 ## v0.1.6-beta
 - Rewrote the whole application using packages to enable `go get`
   - Binary compiled without errors but further testing is required
