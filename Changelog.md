@@ -1,5 +1,8 @@
 # Changelog entry
 
+## v0.1.8-beta
+- Refactored all files to eliminate debug strings and replace for OptVVerbose when applicable to increase maintainability
+
 ## v0.1.7-beta
 - Rewrote func installEnum4linuxNg(), splitting it to increase maintenability
   - Created new func enum4linuxNgPreReqs()
