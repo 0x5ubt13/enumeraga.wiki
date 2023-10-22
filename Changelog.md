@@ -1,5 +1,16 @@
 # Changelog entry
 
+## v0.1.9-beta
+- Refactored functions to increase maintainability
+  - Refactored the entirety of internal/portsIterator/portsIterator.go
+    - Created 21 new functions, one per enumerated protocol
+    - Left the switch case statement clean with only 1 function call
+  - Refactored func InstallMissingTools()
+    - Created func getKeyTools()
+  - Refactored func runTool()
+    - Created func printToolSuccess()
+  - Modified all functions of internal/scans/scans.go
+
 ## v0.1.8-beta
 - Refactored all files to eliminate debug strings and replace for OptVVerbose when applicable to increase maintainability
 
