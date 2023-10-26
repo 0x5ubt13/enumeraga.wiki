@@ -1,5 +1,9 @@
 # Changelog entry
 
+## v0.1.10-beta
+- Added GoDoc badge to README.md
+- Fixed an issue when installing enum4linux-ng that made the installation fail
+
 ## v0.1.9-beta
 - Refactored functions to increase maintainability
   - Refactored the entirety of internal/portsIterator/portsIterator.go
