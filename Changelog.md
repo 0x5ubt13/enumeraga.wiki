@@ -2,7 +2,9 @@
 
 ## v0.1.10-beta
 - Added GoDoc badge to README.md
-- Fixed an issue when installing enum4linux-ng that made the installation fail
+- Fixed several errors in utils.Install() when installing enum4linux-ng that made the installation fail
+- Simplified a redundant return statement in utils.checkToolExists()
+- Improved message presented to the user when waiting for main nmap scan to finish
 
 ## v0.1.9-beta
 - Refactored functions to increase maintainability
