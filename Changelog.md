@@ -1,10 +1,15 @@
 # Changelog entry
 
+## v0.1.11-beta
+- Refactored the HTTP enumeration function in portsIterator.go
+  - Fixed a bug that created a bottleneck
+  - Fixed output from dirsearch
+
 ## v0.1.10-beta
 - Added GoDoc badge to README.md
 - Fixed several errors in utils.Install() when installing enum4linux-ng that made the installation fail
 - Simplified a redundant return statement in utils.checkToolExists()
-- Improved message presented to the user when waiting for main nmap scan to finish
+- Improved message presented to the user when waiting for main Nmap scan to finish
 
 ## v0.1.9-beta
 - Refactored functions to increase maintainability
