@@ -1,5 +1,11 @@
 # Changelog entry
 
+## v0.1.12-beta
+- Modified portsIterator.go
+  - Added comments to each function to improve readability
+  - Added scanning port 593 to MSRPC's enumeration function
+  - Correctly configured Rsync's enumeration function to point towards port 873
+
 ## v0.1.11-beta
 - Refactored the HTTP enumeration function in portsIterator.go
   - Fixed a bug that created a bottleneck
