@@ -5,6 +5,8 @@
   - Added comments to each function to improve readability
   - Added scanning port 593 to MSRPC's enumeration function
   - Correctly configured Rsync's enumeration function to point towards port 873
+  - Cleared TODO: Implemented showmount and mount for NFS
+- Improved flow chart on README.md
 
 ## v0.1.11-beta
 - Refactored the HTTP enumeration function in portsIterator.go
