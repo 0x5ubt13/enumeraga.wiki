@@ -1,5 +1,9 @@
 # Changelog entry
 
+## v0.1.13-beta
+- Implemented --top-ports flag, reducing drastically scanning times!
+- Ran gofmt -s in throughout the codebase
+
 ## v0.1.12-beta
 - Modified portsIterator.go
   - Added comments to each function to improve readability
@@ -14,6 +18,7 @@
   - Fixed output from dirsearch
 
 ## v0.1.10-beta
+From now on changelog messages will be less precise
 - Added GoDoc badge to README.md
 - Fixed several errors in utils.Install() when installing enum4linux-ng that made the installation fail
 - Simplified a redundant return statement in utils.checkToolExists()
