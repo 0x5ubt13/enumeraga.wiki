@@ -1,5 +1,8 @@
 # Changelog entry
 
+## v0.1.15-beta
+- (TODO) Launch testssl.sh when 443 detected
+
 ## v0.1.14-beta
 - Updated README.md to show how the binary can be self-built
 - Fixed multi-target function to show correct strings to stdout
