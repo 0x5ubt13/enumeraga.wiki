@@ -1,5 +1,9 @@
 # Changelog entry
 
+## v0.1.14-beta
+- Updated README.md to show how the binary can be self-built
+- Fixed multi-target function to show correct strings to stdout
+
 ## v0.1.13-beta
 - Implemented --top-ports flag, reducing drastically scanning times!
 - Ran gofmt -s in throughout the codebase
