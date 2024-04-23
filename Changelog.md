@@ -1,7 +1,7 @@
 # Changelog entry
 
 ## v0.1.15-beta
-- (TODO) Launch testssl.sh when 443 detected
+- Launch testssl.sh when 443 detected
 - (TODO) Launch dnscan.py when domain passed as arg
 
 ## v0.1.14-beta
