@@ -2,6 +2,7 @@
 
 ## v0.1.15-beta
 - Launch testssl.sh when 443 detected
+- (TO TEST) Included a consent function to capture when user might want to do OSCP so that tools like metasploit don't run
 - (TODO) Launch dnscan.py when domain passed as arg
 
 ## v0.1.14-beta
